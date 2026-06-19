@@ -808,10 +808,10 @@ section
 	font-size: 20px;
 	font-weight: 700;
 	color: #232323;
-	padding-top: 41px;
-	margin-top: 26px;
+	/* padding-top: 41px; */
+	/* margin-top: 26px; */
 }
-.service_title::before
+/* .service_title::before
 {
 	display: block;
 	position: absolute;
@@ -826,7 +826,7 @@ section
 	height: 3px;
 	background: #20d34a;
 	content: '';
-}
+} */
 .service:hover .service_title
 {
 	color: #FFFFFF;
